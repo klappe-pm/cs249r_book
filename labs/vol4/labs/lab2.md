@@ -11,7 +11,7 @@ Readings: Part III: Running the Machine - Safety Enforcement
 
 By the end of this lab, you will be able to:
 
-- Read and write motor registers over the serial bus protocol 
+- Read and write motor registers over the serial bus protocol
 - Monitor motor temperature and current draw, and detect motors that stop responding
 - Implement a safety governor: a latching finite state machine that halts the robot when a servo leaves its safe operating range
 - Measure the range of motion of each joint and clamp commanded targets to it
