@@ -1,6 +1,6 @@
 {
     "projectName": "cs249r_book",
-    "projectOwner": "harvard-edge",
+    "projectOwner": "klappe-pm",
     "files": [
         "books/vol1/frontmatter/acknowledgements.qmd",
         "books/vol2/frontmatter/acknowledgements.qmd",
@@ -53,7 +53,7 @@
             "login": "jasonjabbour",
             "name": "jasonjabbour",
             "avatar_url": "https://www.gravatar.com/avatar/8903d8f2a027a4b8a49cc86132ca61b8?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
@@ -123,7 +123,7 @@
             "login": "Jared Ping",
             "name": "Jared Ping",
             "avatar_url": "https://www.gravatar.com/avatar/9b40a84de377e719c0e228fd767bc5fa?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
@@ -137,14 +137,7 @@
             "login": "Maximilian Lam",
             "name": "Maximilian Lam",
             "avatar_url": "https://www.gravatar.com/avatar/8863743b4f26c1a20e730fcf7ebc3bc0?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
-            "contributions": []
-        },
-        {
-            "login": "jaysonzlin",
-            "name": "Jayson Lin",
-            "avatar_url": "https://avatars.githubusercontent.com/jaysonzlin",
-            "profile": "https://github.com/jaysonzlin",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
@@ -152,6 +145,13 @@
             "name": "Prawal Pokharel",
             "avatar_url": "https://avatars.githubusercontent.com/prawalpokharel",
             "profile": "https://github.com/prawalpokharel",
+            "contributions": []
+        },
+        {
+            "login": "jaysonzlin",
+            "name": "Jayson Lin",
+            "avatar_url": "https://avatars.githubusercontent.com/jaysonzlin",
+            "profile": "https://github.com/jaysonzlin",
             "contributions": []
         },
         {
@@ -197,20 +197,6 @@
             "contributions": []
         },
         {
-            "login": "kaiM0ves",
-            "name": "jettythek",
-            "avatar_url": "https://avatars.githubusercontent.com/kaiM0ves",
-            "profile": "https://github.com/kaiM0ves",
-            "contributions": []
-        },
-        {
-            "login": "colbybanbury",
-            "name": "Colby Banbury",
-            "avatar_url": "https://avatars.githubusercontent.com/colbybanbury",
-            "profile": "https://github.com/colbybanbury",
-            "contributions": []
-        },
-        {
             "login": "oamazonasgabriel",
             "name": "Gabriel Amazonas",
             "avatar_url": "https://avatars.githubusercontent.com/oamazonasgabriel",
@@ -225,10 +211,17 @@
             "contributions": []
         },
         {
-            "login": "mmaz",
-            "name": "Mark Mazumder",
-            "avatar_url": "https://avatars.githubusercontent.com/mmaz",
-            "profile": "https://github.com/mmaz",
+            "login": "colbybanbury",
+            "name": "Colby Banbury",
+            "avatar_url": "https://avatars.githubusercontent.com/colbybanbury",
+            "profile": "https://github.com/colbybanbury",
+            "contributions": []
+        },
+        {
+            "login": "kaiM0ves",
+            "name": "jettythek",
+            "avatar_url": "https://avatars.githubusercontent.com/kaiM0ves",
+            "profile": "https://github.com/kaiM0ves",
             "contributions": []
         },
         {
@@ -239,17 +232,10 @@
             "contributions": []
         },
         {
-            "login": "srivatsankrishnan",
-            "name": "Srivatsan Krishnan",
-            "avatar_url": "https://avatars.githubusercontent.com/srivatsankrishnan",
-            "profile": "https://github.com/srivatsankrishnan",
-            "contributions": []
-        },
-        {
-            "login": "DivyaAmirtharaj",
-            "name": "Divya Amirtharaj",
-            "avatar_url": "https://avatars.githubusercontent.com/DivyaAmirtharaj",
-            "profile": "https://github.com/DivyaAmirtharaj",
+            "login": "mmaz",
+            "name": "Mark Mazumder",
+            "avatar_url": "https://avatars.githubusercontent.com/mmaz",
+            "profile": "https://github.com/mmaz",
             "contributions": []
         },
         {
@@ -260,6 +246,13 @@
             "contributions": []
         },
         {
+            "login": "srivatsankrishnan",
+            "name": "Srivatsan Krishnan",
+            "avatar_url": "https://avatars.githubusercontent.com/srivatsankrishnan",
+            "profile": "https://github.com/srivatsankrishnan",
+            "contributions": []
+        },
+        {
             "login": "asgalon",
             "name": "Peter Koellner",
             "avatar_url": "https://avatars.githubusercontent.com/asgalon",
@@ -267,10 +260,24 @@
             "contributions": []
         },
         {
-            "login": "aptl26",
-            "name": "Aghyad Deeb",
-            "avatar_url": "https://avatars.githubusercontent.com/aptl26",
-            "profile": "https://github.com/aptl26",
+            "login": "DivyaAmirtharaj",
+            "name": "Divya Amirtharaj",
+            "avatar_url": "https://avatars.githubusercontent.com/DivyaAmirtharaj",
+            "profile": "https://github.com/DivyaAmirtharaj",
+            "contributions": []
+        },
+        {
+            "login": "James-QiuHaoran",
+            "name": "Haoran Qiu",
+            "avatar_url": "https://avatars.githubusercontent.com/James-QiuHaoran",
+            "profile": "https://github.com/James-QiuHaoran",
+            "contributions": []
+        },
+        {
+            "login": "vedant-a-joshi",
+            "name": "Vedant Joshi",
+            "avatar_url": "https://avatars.githubusercontent.com/vedant-a-joshi",
+            "profile": "https://github.com/vedant-a-joshi",
             "contributions": []
         },
         {
@@ -288,38 +295,10 @@
             "contributions": []
         },
         {
-            "login": "vedant-a-joshi",
-            "name": "Vedant Joshi",
-            "avatar_url": "https://avatars.githubusercontent.com/vedant-a-joshi",
-            "profile": "https://github.com/vedant-a-joshi",
-            "contributions": []
-        },
-        {
-            "login": "James-QiuHaoran",
-            "name": "Haoran Qiu",
-            "avatar_url": "https://avatars.githubusercontent.com/James-QiuHaoran",
-            "profile": "https://github.com/James-QiuHaoran",
-            "contributions": []
-        },
-        {
-            "login": "VThuong99",
-            "name": "Thuong Duong",
-            "avatar_url": "https://avatars.githubusercontent.com/VThuong99",
-            "profile": "https://github.com/VThuong99",
-            "contributions": []
-        },
-        {
-            "login": "MichaelSchnebly",
-            "name": "Michael Schnebly",
-            "avatar_url": "https://avatars.githubusercontent.com/MichaelSchnebly",
-            "profile": "https://github.com/MichaelSchnebly",
-            "contributions": []
-        },
-        {
-            "login": "claude",
-            "name": "Claude Opus 4.7 (1M context)",
-            "avatar_url": "https://avatars.githubusercontent.com/claude",
-            "profile": "https://github.com/claude",
+            "login": "aptl26",
+            "name": "Aghyad Deeb",
+            "avatar_url": "https://avatars.githubusercontent.com/aptl26",
+            "profile": "https://github.com/aptl26",
             "contributions": []
         },
         {
@@ -330,24 +309,17 @@
             "contributions": []
         },
         {
-            "login": "AditiR-42",
-            "name": "Aditi Raju",
-            "avatar_url": "https://avatars.githubusercontent.com/AditiR-42",
-            "profile": "https://github.com/AditiR-42",
+            "login": "VThuong99",
+            "name": "Thuong Duong",
+            "avatar_url": "https://avatars.githubusercontent.com/VThuong99",
+            "profile": "https://github.com/VThuong99",
             "contributions": []
         },
         {
-            "login": "ELSuitorHarvard",
-            "name": "ELSuitorHarvard",
-            "avatar_url": "https://avatars.githubusercontent.com/ELSuitorHarvard",
-            "profile": "https://github.com/ELSuitorHarvard",
-            "contributions": []
-        },
-        {
-            "login": "Ekhao",
-            "name": "Emil Njor",
-            "avatar_url": "https://avatars.githubusercontent.com/Ekhao",
-            "profile": "https://github.com/Ekhao",
+            "login": "claude",
+            "name": "Claude Opus 4.7 (1M context)",
+            "avatar_url": "https://avatars.githubusercontent.com/claude",
+            "profile": "https://github.com/claude",
             "contributions": []
         },
         {
@@ -365,6 +337,34 @@
             "contributions": []
         },
         {
+            "login": "ELSuitorHarvard",
+            "name": "ELSuitorHarvard",
+            "avatar_url": "https://avatars.githubusercontent.com/ELSuitorHarvard",
+            "profile": "https://github.com/ELSuitorHarvard",
+            "contributions": []
+        },
+        {
+            "login": "Ekhao",
+            "name": "Emil Njor",
+            "avatar_url": "https://avatars.githubusercontent.com/Ekhao",
+            "profile": "https://github.com/Ekhao",
+            "contributions": []
+        },
+        {
+            "login": "AditiR-42",
+            "name": "Aditi Raju",
+            "avatar_url": "https://avatars.githubusercontent.com/AditiR-42",
+            "profile": "https://github.com/AditiR-42",
+            "contributions": []
+        },
+        {
+            "login": "MichaelSchnebly",
+            "name": "Michael Schnebly",
+            "avatar_url": "https://avatars.githubusercontent.com/MichaelSchnebly",
+            "profile": "https://github.com/MichaelSchnebly",
+            "contributions": []
+        },
+        {
             "login": "eimlav",
             "name": "Eimhin Laverty",
             "avatar_url": "https://avatars.githubusercontent.com/eimlav",
@@ -379,17 +379,17 @@
             "contributions": []
         },
         {
-            "login": "harishb00",
-            "name": "Harish",
-            "avatar_url": "https://avatars.githubusercontent.com/harishb00",
-            "profile": "https://github.com/harishb00",
-            "contributions": []
-        },
-        {
             "login": "jaywonchung",
             "name": "Jae-Won Chung",
             "avatar_url": "https://avatars.githubusercontent.com/jaywonchung",
             "profile": "https://github.com/jaywonchung",
+            "contributions": []
+        },
+        {
+            "login": "BaeHenryS",
+            "name": "Henry Bae",
+            "avatar_url": "https://avatars.githubusercontent.com/BaeHenryS",
+            "profile": "https://github.com/BaeHenryS",
             "contributions": []
         },
         {
@@ -414,17 +414,24 @@
             "contributions": []
         },
         {
-            "login": "BaeHenryS",
-            "name": "Henry Bae",
-            "avatar_url": "https://avatars.githubusercontent.com/BaeHenryS",
-            "profile": "https://github.com/BaeHenryS",
+            "login": "harishb00",
+            "name": "Harish",
+            "avatar_url": "https://avatars.githubusercontent.com/harishb00",
+            "profile": "https://github.com/harishb00",
             "contributions": []
         },
         {
             "login": "Matthew Stewart",
             "name": "Matthew Stewart",
             "avatar_url": "https://www.gravatar.com/avatar/0c931fcfd03cd548d44c90602dd773ba?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
+            "contributions": []
+        },
+        {
+            "login": "pongtr",
+            "name": "Prawat (Pong) Trairatvorakul",
+            "avatar_url": "https://avatars.githubusercontent.com/pongtr",
+            "profile": "https://github.com/pongtr",
             "contributions": []
         },
         {
@@ -432,41 +439,6 @@
             "name": "AndreaMattiaGaravagno",
             "avatar_url": "https://avatars.githubusercontent.com/AndreaMattiaGaravagno",
             "profile": "https://github.com/AndreaMattiaGaravagno",
-            "contributions": []
-        },
-        {
-            "login": "marcozennaro",
-            "name": "Marco Zennaro",
-            "avatar_url": "https://avatars.githubusercontent.com/marcozennaro",
-            "profile": "https://github.com/marcozennaro",
-            "contributions": []
-        },
-        {
-            "login": "euranofshin",
-            "name": "Eura Nofshin",
-            "avatar_url": "https://avatars.githubusercontent.com/euranofshin",
-            "profile": "https://github.com/euranofshin",
-            "contributions": []
-        },
-        {
-            "login": "jzhou1318",
-            "name": "Jennifer Zhou",
-            "avatar_url": "https://avatars.githubusercontent.com/jzhou1318",
-            "profile": "https://github.com/jzhou1318",
-            "contributions": []
-        },
-        {
-            "login": "Shakhtar-Sankur",
-            "name": "Sankur Kundu",
-            "avatar_url": "https://avatars.githubusercontent.com/Shakhtar-Sankur",
-            "profile": "https://github.com/Shakhtar-Sankur",
-            "contributions": []
-        },
-        {
-            "login": "Emeka Ezike",
-            "name": "Emeka Ezike",
-            "avatar_url": "https://www.gravatar.com/avatar/af39c27c6090c50a1921a9b6366e81cc?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
@@ -484,10 +456,31 @@
             "contributions": []
         },
         {
-            "login": "pongtr",
-            "name": "Prawat (Pong) Trairatvorakul",
-            "avatar_url": "https://avatars.githubusercontent.com/pongtr",
-            "profile": "https://github.com/pongtr",
+            "login": "jzhou1318",
+            "name": "Jennifer Zhou",
+            "avatar_url": "https://avatars.githubusercontent.com/jzhou1318",
+            "profile": "https://github.com/jzhou1318",
+            "contributions": []
+        },
+        {
+            "login": "euranofshin",
+            "name": "Eura Nofshin",
+            "avatar_url": "https://avatars.githubusercontent.com/euranofshin",
+            "profile": "https://github.com/euranofshin",
+            "contributions": []
+        },
+        {
+            "login": "Emeka Ezike",
+            "name": "Emeka Ezike",
+            "avatar_url": "https://www.gravatar.com/avatar/af39c27c6090c50a1921a9b6366e81cc?d=identicon&s=100",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
+            "contributions": []
+        },
+        {
+            "login": "Shakhtar-Sankur",
+            "name": "Sankur Kundu",
+            "avatar_url": "https://avatars.githubusercontent.com/Shakhtar-Sankur",
+            "profile": "https://github.com/Shakhtar-Sankur",
             "contributions": []
         },
         {
@@ -498,10 +491,24 @@
             "contributions": []
         },
         {
+            "login": "klappe-pm",
+            "name": "Kevin Lappe",
+            "avatar_url": "https://avatars.githubusercontent.com/klappe-pm",
+            "profile": "https://github.com/klappe-pm",
+            "contributions": []
+        },
+        {
+            "login": "marcozennaro",
+            "name": "Marco Zennaro",
+            "avatar_url": "https://avatars.githubusercontent.com/marcozennaro",
+            "profile": "https://github.com/marcozennaro",
+            "contributions": []
+        },
+        {
             "login": "jianqingdu",
             "name": "jianqingdu",
             "avatar_url": "https://www.gravatar.com/avatar/971cc53d0a50e088ee7c1265a7a9dc83?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
@@ -515,49 +522,14 @@
             "login": "Tess314",
             "name": "Tess314",
             "avatar_url": "https://www.gravatar.com/avatar/4ad8cdf19eb3b666ace97d3eedb19278?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "octo-patch",
             "name": "octo-patch",
             "avatar_url": "https://www.gravatar.com/avatar/7b9f68b8fe48fe0a445488a3c475c2ca?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
-            "contributions": []
-        },
-        {
-            "login": "Allenkzl",
-            "name": "Allenkzl",
-            "avatar_url": "https://avatars.githubusercontent.com/Allenkzl",
-            "profile": "https://github.com/Allenkzl",
-            "contributions": []
-        },
-        {
-            "login": "DIYA73",
-            "name": "didi",
-            "avatar_url": "https://avatars.githubusercontent.com/DIYA73",
-            "profile": "https://github.com/DIYA73",
-            "contributions": []
-        },
-        {
-            "login": "Aditya Mulik",
-            "name": "Aditya Mulik",
-            "avatar_url": "https://www.gravatar.com/avatar/28e88c1eb98579e4575f6902b45f7ee7?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
-            "contributions": []
-        },
-        {
-            "login": "alex-oesterling",
-            "name": "Alex Oesterling",
-            "avatar_url": "https://avatars.githubusercontent.com/alex-oesterling",
-            "profile": "https://github.com/alex-oesterling",
-            "contributions": []
-        },
-        {
-            "login": "FinAminToastCrunch",
-            "name": "Fin Amin",
-            "avatar_url": "https://avatars.githubusercontent.com/FinAminToastCrunch",
-            "profile": "https://github.com/FinAminToastCrunch",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
@@ -575,6 +547,41 @@
             "contributions": []
         },
         {
+            "login": "Aditya Mulik",
+            "name": "Aditya Mulik",
+            "avatar_url": "https://www.gravatar.com/avatar/28e88c1eb98579e4575f6902b45f7ee7?d=identicon&s=100",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
+            "contributions": []
+        },
+        {
+            "login": "alex-oesterling",
+            "name": "Alex Oesterling",
+            "avatar_url": "https://avatars.githubusercontent.com/alex-oesterling",
+            "profile": "https://github.com/alex-oesterling",
+            "contributions": []
+        },
+        {
+            "login": "FinAminToastCrunch",
+            "name": "Fin Amin",
+            "avatar_url": "https://avatars.githubusercontent.com/FinAminToastCrunch",
+            "profile": "https://github.com/FinAminToastCrunch",
+            "contributions": []
+        },
+        {
+            "login": "Allenkzl",
+            "name": "Allenkzl",
+            "avatar_url": "https://avatars.githubusercontent.com/Allenkzl",
+            "profile": "https://github.com/Allenkzl",
+            "contributions": []
+        },
+        {
+            "login": "DIYA73",
+            "name": "didi",
+            "avatar_url": "https://avatars.githubusercontent.com/DIYA73",
+            "profile": "https://github.com/DIYA73",
+            "contributions": []
+        },
+        {
             "login": "Gjain234",
             "name": "Gauri Jain",
             "avatar_url": "https://avatars.githubusercontent.com/Gjain234",
@@ -582,17 +589,17 @@
             "contributions": []
         },
         {
-            "login": "imuday984",
-            "name": "Udayvardhan Singh Rathore",
-            "avatar_url": "https://avatars.githubusercontent.com/imuday984",
-            "profile": "https://github.com/imuday984",
-            "contributions": []
-        },
-        {
             "login": "gnodipac886",
             "name": "gnodipac886",
             "avatar_url": "https://avatars.githubusercontent.com/gnodipac886",
             "profile": "https://github.com/gnodipac886",
+            "contributions": []
+        },
+        {
+            "login": "imuday984",
+            "name": "Udayvardhan Singh Rathore",
+            "avatar_url": "https://avatars.githubusercontent.com/imuday984",
+            "profile": "https://github.com/imuday984",
             "contributions": []
         },
         {
@@ -610,10 +617,10 @@
             "contributions": []
         },
         {
-            "login": "RinZ27",
-            "name": "Rin",
-            "avatar_url": "https://avatars.githubusercontent.com/RinZ27",
-            "profile": "https://github.com/RinZ27",
+            "login": "Roldao-Neto",
+            "name": "Rolds",
+            "avatar_url": "https://avatars.githubusercontent.com/Roldao-Neto",
+            "profile": "https://github.com/Roldao-Neto",
             "contributions": []
         },
         {
@@ -624,10 +631,10 @@
             "contributions": []
         },
         {
-            "login": "Roldao-Neto",
-            "name": "Rolds",
-            "avatar_url": "https://avatars.githubusercontent.com/Roldao-Neto",
-            "profile": "https://github.com/Roldao-Neto",
+            "login": "RinZ27",
+            "name": "Rin",
+            "avatar_url": "https://avatars.githubusercontent.com/RinZ27",
+            "profile": "https://github.com/RinZ27",
             "contributions": []
         },
         {
@@ -655,7 +662,7 @@
             "login": "Fatima Shah",
             "name": "Fatima Shah",
             "avatar_url": "https://www.gravatar.com/avatar/468ef35acc69f3266efd700992daa369?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
@@ -694,17 +701,17 @@
             "contributions": []
         },
         {
-            "login": "aethernavshulkraven-allain",
-            "name": "\u0905\u0930\u0928\u0935 \u0936\u0941\u0915\u094d\u0932\u093e | Arnav Shukla",
-            "avatar_url": "https://avatars.githubusercontent.com/aethernavshulkraven-allain",
-            "profile": "https://github.com/aethernavshulkraven-allain",
-            "contributions": []
-        },
-        {
             "login": "Pratham-ja",
             "name": "Pratham Chaudhary",
             "avatar_url": "https://avatars.githubusercontent.com/Pratham-ja",
             "profile": "https://github.com/Pratham-ja",
+            "contributions": []
+        },
+        {
+            "login": "adil-mubashir-ch",
+            "name": "Adil Mubashir Chaudhry",
+            "avatar_url": "https://avatars.githubusercontent.com/adil-mubashir-ch",
+            "profile": "https://github.com/adil-mubashir-ch",
             "contributions": []
         },
         {
@@ -722,10 +729,10 @@
             "contributions": []
         },
         {
-            "login": "atcheng2",
-            "name": "Andy Cheng",
-            "avatar_url": "https://avatars.githubusercontent.com/atcheng2",
-            "profile": "https://github.com/atcheng2",
+            "login": "coyaSONG",
+            "name": "coyaSONG",
+            "avatar_url": "https://avatars.githubusercontent.com/coyaSONG",
+            "profile": "https://github.com/coyaSONG",
             "contributions": []
         },
         {
@@ -750,17 +757,17 @@
             "contributions": []
         },
         {
+            "login": "bilgeacun",
+            "name": "Bilge Acun",
+            "avatar_url": "https://avatars.githubusercontent.com/bilgeacun",
+            "profile": "https://github.com/bilgeacun",
+            "contributions": []
+        },
+        {
             "login": "cursoragent",
             "name": "Cursor Agent",
             "avatar_url": "https://avatars.githubusercontent.com/cursoragent",
             "profile": "https://github.com/cursoragent",
-            "contributions": []
-        },
-        {
-            "login": "coyaSONG",
-            "name": "coyaSONG",
-            "avatar_url": "https://avatars.githubusercontent.com/coyaSONG",
-            "profile": "https://github.com/coyaSONG",
             "contributions": []
         },
         {
@@ -771,10 +778,10 @@
             "contributions": []
         },
         {
-            "login": "bilgeacun",
-            "name": "Bilge Acun",
-            "avatar_url": "https://avatars.githubusercontent.com/bilgeacun",
-            "profile": "https://github.com/bilgeacun",
+            "login": "abigailswallow",
+            "name": "abigailswallow",
+            "avatar_url": "https://avatars.githubusercontent.com/abigailswallow",
+            "profile": "https://github.com/abigailswallow",
             "contributions": []
         },
         {
@@ -785,17 +792,10 @@
             "contributions": []
         },
         {
-            "login": "adil-mubashir-ch",
-            "name": "Adil Mubashir Chaudhry",
-            "avatar_url": "https://avatars.githubusercontent.com/adil-mubashir-ch",
-            "profile": "https://github.com/adil-mubashir-ch",
-            "contributions": []
-        },
-        {
-            "login": "abigailswallow",
-            "name": "abigailswallow",
-            "avatar_url": "https://avatars.githubusercontent.com/abigailswallow",
-            "profile": "https://github.com/abigailswallow",
+            "login": "aethernavshulkraven-allain",
+            "name": "\u0905\u0930\u0928\u0935 \u0936\u0941\u0915\u094d\u0932\u093e | Arnav Shukla",
+            "avatar_url": "https://avatars.githubusercontent.com/aethernavshulkraven-allain",
+            "profile": "https://github.com/aethernavshulkraven-allain",
             "contributions": []
         },
         {
@@ -803,6 +803,13 @@
             "name": "Aritra Ghosh",
             "avatar_url": "https://avatars.githubusercontent.com/arighosh05",
             "profile": "https://github.com/arighosh05",
+            "contributions": []
+        },
+        {
+            "login": "atcheng2",
+            "name": "Andy Cheng",
+            "avatar_url": "https://avatars.githubusercontent.com/atcheng2",
+            "profile": "https://github.com/atcheng2",
             "contributions": []
         },
         {
@@ -886,147 +893,147 @@
             "login": "Costin-Andrei Oncescu",
             "name": "Costin-Andrei Oncescu",
             "avatar_url": "https://www.gravatar.com/avatar/fc4f3460cdfb9365ab59bdeafb06413e?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "Baldassarre Cesarano",
             "name": "Baldassarre Cesarano",
             "avatar_url": "https://www.gravatar.com/avatar/13b816dd84837bb4700a55f47a70763e?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "formlsysbookissue",
             "name": "formlsysbookissue",
             "avatar_url": "https://www.gravatar.com/avatar/0d6b8616427d8b19d425c9808692e347?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "Annie Laurie Cook",
             "name": "Annie Laurie Cook",
             "avatar_url": "https://www.gravatar.com/avatar/7cd8d5dfd83071f23979019d97655dc5?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "Parampreet Singh",
             "name": "Parampreet Singh",
             "avatar_url": "https://www.gravatar.com/avatar/5aa037840c0ca11ee42784ed4843c655?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "Vijay Edupuganti",
             "name": "Vijay Edupuganti",
             "avatar_url": "https://www.gravatar.com/avatar/b15b6e0e9adf58099905c1a0fd474cb9?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "Jothi Ramaswamy",
             "name": "Jothi Ramaswamy",
             "avatar_url": "https://www.gravatar.com/avatar/f88052cca4f401d9b0f43aed0a53434a?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "Mehdi Boutayeb",
             "name": "Mehdi Boutayeb",
             "avatar_url": "https://www.gravatar.com/avatar/091cf526234f3812a8faf116148c79d7?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "Batur Arslan",
             "name": "Batur Arslan",
             "avatar_url": "https://www.gravatar.com/avatar/35a8d9ffd03f05e79a2c6ce6206a56f2?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "Curren Iyer",
             "name": "Curren Iyer",
             "avatar_url": "https://www.gravatar.com/avatar/bd53d146aa888548c8db4da02bf81e7a?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "Fatima Shah",
             "name": "Fatima Shah",
             "avatar_url": "https://www.gravatar.com/avatar/468ef35acc69f3266efd700992daa369?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "Jahnic Beck",
             "name": "Jahnic Beck",
             "avatar_url": "https://www.gravatar.com/avatar/13a9b038845f7d0121cada38c81a6a11?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "Pratham-ja",
             "name": "Pratham-ja",
             "avatar_url": "https://www.gravatar.com/avatar/438310e71ca943b41e92065c2dbbddb6?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "Edward Jin",
             "name": "Edward Jin",
             "avatar_url": "https://www.gravatar.com/avatar/8d8410338458e08bd5e4b96f58e1c217?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "bluebaer7",
             "name": "bluebaer7",
             "avatar_url": "https://www.gravatar.com/avatar/ef139181fe00190f21730f6912532e9e?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "yanjingl",
             "name": "yanjingl",
             "avatar_url": "https://www.gravatar.com/avatar/f5d58ba6aa9b00189d4c018d370e8f43?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "a-saraf",
             "name": "a-saraf",
             "avatar_url": "https://www.gravatar.com/avatar/a5a47df988ab1720dd706062e523ca32?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "songhan",
             "name": "songhan",
             "avatar_url": "https://www.gravatar.com/avatar/c2dc311aa8122d5f5f061e1db14682b1?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "jvijay",
             "name": "jvijay",
             "avatar_url": "https://www.gravatar.com/avatar/4814aad67982ab07a69006a1ce9d2a72?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "rnjema",
             "name": "rnjema",
             "avatar_url": "https://www.gravatar.com/avatar/be404570cc1dfd4ea381fe7a7d976f36?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         },
         {
             "login": "Zishen",
             "name": "Zishen",
             "avatar_url": "https://www.gravatar.com/avatar/43b1feff77c8a95fd581774fb8ec891f?d=identicon&s=100",
-            "profile": "https://github.com/harvard-edge/cs249r_book/graphs/contributors",
+            "profile": "https://github.com/klappe-pm/cs249r_book/graphs/contributors",
             "contributions": []
         }
     ],
